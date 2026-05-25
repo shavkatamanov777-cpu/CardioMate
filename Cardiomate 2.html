@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardioMate - Heart Partner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <style>
+        .glass-effect { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .hero-gradient { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+        .heart-pulse { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+<nav id="navbar" class="fixed top-0 left-0 w-full z-50 glass-effect border-b border-slate-200 transition-transform duration-300 bg-white">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center w-full">
+        
+        <a href="Cardiomate 2.html" class="flex items-center gap-2 shrink-0">
+            <i class="fa-solid fa-heart-pulse text-red-600 text-2xl"></i>
+            <span class="text-2xl font-bold tracking-tight text-slate-900">CardioMate</span>
+        </a>
+
+        <div class="hidden md:flex gap-8 font-medium items-center">
+            <a href="Cardiomate 2.html" class="hover:text-red-600 transition">Home</a>
+            <a href="about.html" class="hover:text-red-600 transition">About Us</a>
+            <a href="comment.html" class="hover:text-red-600 transition">Comments</a>
+            <a href="#features" class="hover:text-red-600 transition">Features</a>
+            
+            <div id="login-container">
+                <div id="g_id_onload"
+                     data-client_id="629592901930-4enh6clrl4r77i2lihl5linfb3163av5.apps.googleusercontent.com"
+                     data-callback="handleCredentialResponse">
+                </div>
+                <div class="g_id_signin" data-type="standard"></div>
+            </div>
+
+            <div id="user-profile" class="hidden flex items-center gap-3 bg-slate-100 p-1 pr-4 rounded-full border border-slate-200 shadow-sm">
+                <img id="user-img" src="Cardiomate 2.html" alt="User" class="w-8 h-8 rounded-full border border-red-500 object-cover">
+                <span id="user-name" class="font-medium text-slate-900 text-sm"></span>
+                <button onclick="logout()" class="text-xs text-red-600 font-bold hover:underline ml-2">Chiqish</button>
+            </div>
+        </div>
+
+        <button id="menu-btn" class="md:hidden text-slate-900 text-3xl focus:outline-none p-2 ml-auto">
+            <i class="fa-solid fa-bars" id="menu-icon"></i>
+        </button>
+    </div>
+</nav>
+
+<header class="hero-gradient text-white py-20 px-6 pt-32">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+                Protect the <span class="text-red-500">Rhythm</span> of Your Life.
+            </h1>
+            <p class="text-lg text-slate-300 mb-8">Your heart partner for monitoring, AI analysis, and medical guidance.</p>
+            <div class="flex gap-4">
+                <a href="#contact" class="bg-red-600 text-white px-8 py-3 rounded-lg font-bold hover:bg-red-700 transition">Get Started</a>
+            </div>
+        </div>
+        <div class="flex justify-center">
+            <i class="fa-solid fa-heart-pulse text-[12rem] text-red-600 heart-pulse"></i>
+        </div>
+    </div>
+</header>
+
+<section id="team" class="py-20 px-6 bg-slate-50">
+    <div class="max-w-7xl mx-auto">
+        <h3 class="text-3xl font-bold text-center mb-12">Meet Our Experts</h3>
+        <div class="grid md:grid-cols-1 gap-8">
+            <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm flex flex-col md:flex-row items-center gap-8">
+                <div class="w-48 h-48 shrink-0 rounded-2xl overflow-hidden border-2 border-red-500">
+                    <img src="shavkat amanov.jpg" alt="Amanov Shavkat" class="w-full h-full object-cover">
+                </div>
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl font-bold text-slate-900">Amanov Shavkat</h2>
+                    <p class="text-red-600 font-bold mb-4">Founder & CEO</p>
+                    <p class="text-slate-600 mb-4">Medical student at <span class="font-bold">Tashkent State Medical University</span>. Combining clinical expertise with advanced software development.</p>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm flex flex-col md:flex-row items-center gap-8">
+                <div class="w-48 h-48 shrink-0 rounded-2xl overflow-hidden border-2 border-red-500">
+                    <img src="4.jpg" alt="Tursunqulov Ilxomjon" class="w-full h-full object-cover">
+                </div>
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl font-bold text-slate-900">Tursunqulov Ilxomjon Kamolovich</h2>
+                    <p class="text-red-600 font-bold mb-2">Chief Medical Consultant</p>
+                    <p class="text-slate-700 font-medium italic mb-2">Interventional Arrhythmologist & Cardiovascular Surgeon</p>
+                    <p class="text-slate-600 mb-2">Adult surgical specialist with <span class="font-bold">6 years experience</span>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="py-8 text-center text-slate-500 border-t border-slate-200">
+    <p>© 2026 CardioMate - Heart Partner</p>
+</footer>
+
+<script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const navbar = document.getElementById('navbar');
+
+    menuBtn.onclick = () => {
+        mobileMenu.classList.toggle('hidden');
+        menuIcon.classList.toggle('fa-bars');
+        menuIcon.classList.toggle('fa-xmark');
+    };
+
+    window.onscroll = () => {
+        if (window.scrollY < 80) {
+            navbar.style.transform = "translateY(0)";
+        } else {
+            navbar.style.transform = "translateY(-100%)";
+        }
+    };
+
+    // Google Login Callback Funksiyasi
+    function handleCredentialResponse(response) {
+        // Kelgan JWT tokenni dekod qilish
+        const responsePayload = JSON.parse(atob(response.credential.split('.')[1]));
+
+        // Login tugmasini yashirish
+        document.getElementById('login-container').classList.add('hidden');
+
+        // Profil bo'limini ko'rsatish va ma'lumotlarni to'ldirish
+        const profile = document.getElementById('user-profile');
+        const userImg = document.getElementById('user-img');
+        const userName = document.getElementById('user-name');
+
+        userImg.src = responsePayload.picture;
+        userName.textContent = responsePayload.name;
+        profile.classList.remove('hidden');
+
+        console.log("Xush kelibsiz: " + responsePayload.name);
+    }
+
+    // Chiqish funksiyasi
+    function logout() {
+        google.accounts.id.disableAutoSelect();
+        // Sahifani yangilash orqali holatni dastlabki holga qaytarish
+        location.reload();
+    }
+</script>
+</body>
+</html>

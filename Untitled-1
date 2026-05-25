@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>About the Team - CardioMate</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    </head>
+    <body class="bg-slate-50 font-sans">
+        <div class="max-w-4xl mx-auto py-16 px-6">
+            <!-- Make sure index.html matches your main file name! -->
+            <a href="Cardiomate 2.html" class="inline-flex items-center text-red-600 font-bold mb-10 hover:underline">
+                <i class="fa-solid fa-arrow-left mr-2"></i> Back to Home
+            </a>
+
+            <!-- Amanov Shavkat Section -->
+            <div id="shavkat" class="mb-16 bg-white p-10 rounded-3xl shadow-sm border border-slate-200">
+                <h1 class="text-4xl font-bold text-slate-900 mb-2">Yorqinov Shoxjahon</h1>
+                <p class="text-red-600 text-xl font-semibold mb-6">Assistant Developer & tech-advisor</p>
+                <h2 class="text-2xl font-bold mb-4 text-slate-800"></h2>
+                <ul class="space-y-3 text-slate-600">
+                    <div class="w-32 h-32 rounded-2xl overflow-hidden border-2 border-red-500 shrink-0">
+                        <img src="hasan yobr.jpg" alt="Yorqinov Shoxjahon" class="w-full h-full object-cover" />
+                    </div>
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-check text-red-600 mt-1"></i> Architect of the CardioMate AI monitoring
+                        ecosystem.
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="fa-solid fa-check text-red-600 mt-1"></i> Expert in software development and AI
+                        programs.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Yorqinov Shoxjahon Section -->
+            <div id="shoxjahon" class="bg-white p-10 rounded-3xl shadow-sm border border-slate-200">
+                <div class="flex flex-col md:flex-row gap-8 items-center mb-8">
+                    <div class="w-32 h-32 rounded-2xl overflow-hidden border-2 border-red-500 shrink-0">
+                        <img src="shavkat amanov.jpg" alt="Amanov Shavkat" class="w-full h-full object-cover" />
+                    </div>
+                    <div>
+                        <h1 class="text-4xl font-bold text-slate-900">Amanov Shavkat</h1>
+                        <p class="text-red-600 text-xl font-semibold">Founder & CEO</p>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold mb-4 text-slate-800">Academic & Technical Background</h2>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    As a medical student at <strong>Tashkent State Medical University</strong> (enrolled 2024), I
+                    combine clinical expertise with advanced software development to create life-saving technology.
+                </p>
+
+                <ul class="space-y-4 text-slate-600">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-code text-blue-500 mt-1"></i>
+                        <span
+                            ><strong>AI Development:</strong> Building the core diagnostic logic for the
+                            <strong>CardioMate</strong> platform.</span
+                        >
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-brain text-blue-500 mt-1"></i>
+                        <span
+                            ><strong>Innovation:</strong> Researching the intersection of AI and medical
+                            diagnosis.</span
+                        >
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-microscope text-blue-500 mt-1"></i>
+                        <span><strong>Medical Research:</strong> Focused on human physiology and biochemistry.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- Mansur Nosirov's Detailed Info -->
+        <div id="nosirov" class="bg-white p-10 rounded-3xl shadow-lg border border-slate-200">
+            <div class="flex flex-col md:flex-row gap-8 items-center mb-8">
+                <div class="w-32 h-32 rounded-2xl overflow-hidden border-2 border-red-500 shrink-0">
+                    <!-- Ensure his photo file (mansur.jpg) is in your CARDIOMATE 2 folder -->
+                    <img src="mansur doktor.jpg" alt="Mansur Nosirov" class="w-full h-full object-cover" />
+                </div>
+                <div>
+                    <h1 class="text-4xl font-bold text-slate-900">Mansur Nosirov</h1>
+                    <p class="text-red-600 text-xl font-semibold">Chief Medical Consultant & Clinical Lead</p>
+                </div>
+            </div>
+
+            <h2 class="text-2xl font-bold mb-4 text-slate-800">Professional Profile</h2>
+            <p class="text-slate-600 mb-6 leading-relaxed">
+                With a distinguished career at the <strong>National Children's Medical Center</strong>, Dr. Nosirov
+                brings colossal experience in the diagnosis and treatment of complex cardiac conditions. As our Chief
+                Consultant, he ensures that the CardioMate AI platform meets the rigorous demands of real-world clinical
+                environments.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-6 text-slate-600">
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                    <h3 class="font-bold text-slate-900 mb-2 italic">Clinical Expertise</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i> Advanced Pediatric & Adult Heart
+                            Diagnosis.
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-green-500 mt-1"></i> Specialist in Cardiac Interventions
+                            and Cures.
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                    <h3 class="font-bold text-slate-900 mb-2 italic">CardioMate Role</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-microchip text-blue-500 mt-1"></i> Monitoring and validating Pacemaker
+                            algorithms.
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-shield-halved text-blue-500 mt-1"></i> Chief Advisor for Medical AI
+                            safety standards.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
