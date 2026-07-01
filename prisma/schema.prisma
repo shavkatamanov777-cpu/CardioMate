@@ -1,0 +1,77 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Gender {
+  MALE
+  FEMALE
+  OTHER
+}
+
+enum RhythmType {
+  SINUS
+  AFIB
+  AFLUTTER
+  VT
+  SVT
+  PACED
+  OTHER
+}
+
+model Patient {
+  id            String     @id @default(uuid())
+  name          String
+  age           Int
+  gender        Gender
+  weight        Float
+  height        Float
+  eGFR          Float?
+  lvef          Float?
+  heartRate     Int?
+  bpSystolic    Int?
+  bpDiastolic   Int?
+  rhythm        RhythmType @default(SINUS)
+  comorbidities Json       @default("{}")
+  medications   Json       @default("{}")
+  createdAt     DateTime   @default(now())
+  updatedAt     DateTime   @updatedAt
+  ecgAnalyses   ECGAnalysis[]
+  simulations   Simulation[]
+}
+
+model ECGAnalysis {
+  id               String   @id @default(uuid())
+  patientId        String
+  patient          Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  filename         String
+  rhythmType       String
+  confidence       Float
+  keyFindings      Json
+  recommendations  Json
+  chads2vascImpact String?
+  disclaimer       String
+  createdAt        DateTime @default(now())
+
+  @@index([patientId])
+}
+
+model Simulation {
+  id           String   @id @default(uuid())
+  patientId    String
+  patient      Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  hrBefore     Int
+  hrAfter      Int
+  rhythmBefore String
+  rhythmAfter  String
+  score        Int
+  drugsUsed    Json
+  alcoholClass String?
+  createdAt    DateTime @default(now())
+
+  @@index([patientId])
+}
